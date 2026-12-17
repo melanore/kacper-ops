@@ -7670,6 +7670,16 @@
    "by": "p-dad",
    "created": 1797530673895,
    "updated": 1797530673896
+  },
+  "mxrzr3labeq24std": {
+   "id": "mxrzr3labeq24std",
+   "type": "feed",
+   "t": 1797530400000,
+   "by": "p-dad",
+   "created": 1797538064878,
+   "updated": 1797538064879,
+   "side": "bottle",
+   "ml": 140
   }
  }
 }
