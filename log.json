@@ -7754,6 +7754,14 @@
    "updated": 1797587962687,
    "side": "bottle",
    "ml": 140
+  },
+  "mxt3b9l99ek7t12o": {
+   "id": "mxt3b9l99ek7t12o",
+   "type": "pee",
+   "t": 1797588000000,
+   "by": "p-mom",
+   "created": 1797604510797,
+   "updated": 1797604510798
   }
  }
 }
