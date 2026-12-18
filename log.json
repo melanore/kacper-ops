@@ -7723,7 +7723,8 @@
    "t": 1797573600000,
    "by": "p-dad",
    "created": 1797587345484,
-   "updated": 1797587345485,
+   "updated": 1797587942933,
+   "deleted": true,
    "side": "bottle",
    "ml": 140
   },
